@@ -1,0 +1,26 @@
+{
+  "screamer": {
+    "sounds": [
+      "creepypasta_nightmare:screamer"
+    ],
+    "subtitle": "subtitles.creepypasta_nightmare.screamer"
+  },
+  "breath": {
+    "sounds": [
+      "creepypasta_nightmare:breath"
+    ],
+    "subtitle": "subtitles.creepypasta_nightmare.breath"
+  },
+  "presence": {
+    "sounds": [
+      "creepypasta_nightmare:presence"
+    ],
+    "subtitle": "subtitles.creepypasta_nightmare.presence"
+  },
+  "moan": {
+    "sounds": [
+      "creepypasta_nightmare:moan"
+    ],
+    "subtitle": "subtitles.creepypasta_nightmare.moan"
+  }
+}

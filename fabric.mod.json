@@ -1,0 +1,29 @@
+{
+  "schemaVersion": 1,
+  "id": "creepypasta_nightmare",
+  "version": "${version}",
+  "name": "Creepypasta Nightmare",
+  "description": "Gradual horror creepypasta: stalker entity, screamers, nightmare dimension, corruption and broken chunks.",
+  "authors": [
+    "Luis Marcelo",
+    "ChatGPT"
+  ],
+  "contact": {},
+  "license": "ARR",
+  "icon": "assets/creepypasta_nightmare/icon.png",
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "com.luismarcelo.creepypasta.CreepyPastaNightmareMod"
+    ],
+    "client": [
+      "com.luismarcelo.creepypasta.client.CreepyPastaNightmareClient"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.16.14",
+    "minecraft": "1.21.4",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
